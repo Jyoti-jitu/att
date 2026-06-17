@@ -47,9 +47,7 @@ bluetooth/
 
 ## ⚡ Local Development Setup
 
-### Prerequisites
-- Node.js installed
-- A free [Supabase](https://supabase.com/) account for the database
+
 
 ### 1. Database Setup (Supabase)
 This project uses Supabase for a permanent, real-time database.
@@ -105,7 +103,7 @@ This system uses multi-layer verification to reduce proxy attendance by approxim
    - Sessions are specific to a university `Branch` and `Section`. 
    - A dynamic **6-digit Verification Code** is randomly generated and must be visibly provided to the class by the teacher upon starting the session.
 
----
+--- 
 
 ## 🔐 Demo Credentials
 
