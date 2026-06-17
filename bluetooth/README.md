@@ -47,7 +47,7 @@ bluetooth/
 
 
 
-
+jiyu
 
 ### 1. Database Setup (Supabase)
 This project uses Supabase for a permanent, real-time database.
