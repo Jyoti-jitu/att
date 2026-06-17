@@ -83,7 +83,6 @@ This project uses Supabase for a permanent, real-time database.
    ```
 4. Start the frontend: `npm run dev`
 
-*(Note: If you skip the Supabase setup, the system will gracefully fall back to "Mock Mode" using temporary memory, which is great for quick local demos but won't save data permanently!)*
 
 ---
 
