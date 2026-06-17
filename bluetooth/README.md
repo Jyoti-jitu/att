@@ -45,7 +45,7 @@ bluetooth/
 
 ---
 
-## ⚡ Local Development Setup
+
 
 
 
